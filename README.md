@@ -12,7 +12,7 @@ This repository is a fork of the [OpenAI Agents SDK for Python](https://github.c
 
 ## Local verification
 
-Use Python, uv and Make. Run these commands from the repository root.
+Use Python 3.12, uv and Make. Run these commands from the repository root.
 
 ~~~sh
 make sync
